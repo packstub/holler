@@ -2,7 +2,7 @@
 
 All notable changes to `packstub/holler` are documented in this file.
 
-## Unreleased
+## 1.0.1 — 2026-12-09
 
 - The widget runs `@packstub/holler` 1.1.0: someone left alone in a call that rings again is no longer hung up as dropped
 
