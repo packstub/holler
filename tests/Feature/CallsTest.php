@@ -137,6 +137,9 @@ it('lets the callee decline and the caller learn about it', function (): void {
 });
 
 it('marks a ringing call cancelled when the caller hangs up and hung up once it ran', function (): void {
+    // The duration is whole seconds between two stored times: a clock that ticks mid-test makes it 91.
+    $this->freezeSecond();
+
     $call = ring($this->ion, $this->ana);
     $this->actingAs($this->ion)->postJson(callsRoute('hangup', ['call' => $call]))->assertJsonPath('end_reason', 'cancelled');
 
